@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkvvaymuhldwk"
+path="res://.godot/imported/wasnt even playing M.mp3-42ee9bdf028856c6a4768a4825c928ca.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/wasnt even playing M.mp3"
+dest_files=["res://.godot/imported/wasnt even playing M.mp3-42ee9bdf028856c6a4768a4825c928ca.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

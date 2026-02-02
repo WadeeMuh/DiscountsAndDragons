@@ -1,0 +1,145 @@
+[gd_scene load_steps=12 format=3 uid="uid://c672j0wtywqmb"]
+
+[ext_resource type="Texture2D" uid="uid://djci6y7g5ix12" path="res://logo.png" id="1_g4wvt"]
+[ext_resource type="Script" uid="uid://utl3xs21qdlj" path="res://credits.gd" id="1_pjc1l"]
+[ext_resource type="FontFile" uid="uid://dow138wpjmw0p" path="res://pixelatedczs.ttf" id="2_pjc1l"]
+[ext_resource type="Texture2D" uid="uid://nkutgm5nhd76" path="res://intro_logo.png" id="3_j6beo"]
+[ext_resource type="Script" uid="uid://lson0dnh5b0w" path="res://controller_back_credits.gd" id="5_j6beo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4av4j"]
+texture = ExtResource("1_g4wvt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5em78"]
+texture = ExtResource("3_j6beo")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4wvt"]
+bg_color = Color(5.43877e-06, 0.537353, 0.390749, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pjc1l"]
+bg_color = Color(0, 0.365664, 0.262604, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j6beo"]
+bg_color = Color(0, 0.736309, 0.539641, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjc1l"]
+size = Vector2(210, 72)
+
+[node name="credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pjc1l")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="Panel" type="Panel" parent="."]
+z_index = 1
+layout_mode = 0
+offset_left = 376.0
+offset_top = -32.0
+offset_right = 416.0
+offset_bottom = 8.0
+scale = Vector2(10, 10)
+theme_override_styles/panel = SubResource("StyleBoxTexture_4av4j")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 290.0
+offset_right = 617.0
+offset_bottom = 338.0
+theme_override_fonts/font = ExtResource("2_pjc1l")
+theme_override_font_sizes/font_size = 36
+text = "Created By:"
+
+[node name="Panel2" type="Panel" parent="."]
+z_index = 1
+layout_mode = 0
+offset_left = 250.0
+offset_top = -4.0
+offset_right = 290.0
+offset_bottom = 36.0
+scale = Vector2(16.3, 16.3)
+theme_override_styles/panel = SubResource("StyleBoxTexture_5em78")
+
+[node name="Label2" type="Label" parent="."]
+z_index = 5
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 300.0
+offset_bottom = 75.0
+theme_override_fonts/font = ExtResource("2_pjc1l")
+theme_override_font_sizes/font_size = 18
+text = "Made With Godot
+(godotengine.org/license)"
+horizontal_alignment = 1
+
+[node name="back_button" type="Button" parent="."]
+z_index = 20
+layout_mode = 0
+offset_left = 56.0
+offset_top = 536.0
+offset_right = 266.0
+offset_bottom = 608.0
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("2_pjc1l")
+theme_override_font_sizes/font_size = 42
+theme_override_styles/focus = SubResource("StyleBoxFlat_g4wvt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g4wvt")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pjc1l")
+theme_override_styles/normal = SubResource("StyleBoxFlat_j6beo")
+text = "BACK"
+
+[node name="controller_back_credits" type="Area2D" parent="."]
+collision_layer = 2147483648
+collision_mask = 2147483648
+script = ExtResource("5_j6beo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller_back_credits"]
+position = Vector2(161, 572)
+shape = SubResource("RectangleShape2D_pjc1l")
+
+[connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
+[connection signal="area_entered" from="controller_back_credits" to="controller_back_credits" method="_on_area_entered"]
+[connection signal="area_exited" from="controller_back_credits" to="controller_back_credits" method="_on_area_exited"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://comqwpln86si1"
+path="res://.godot/imported/ow M.mp3-2b95eccd92dbd5ac2e3ff98b796e9fc9.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/ow M.mp3"
+dest_files=["res://.godot/imported/ow M.mp3-2b95eccd92dbd5ac2e3ff98b796e9fc9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

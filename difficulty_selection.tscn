@@ -1,0 +1,274 @@
+[gd_scene load_steps=19 format=3 uid="uid://bgc75vf7e2hpq"]
+
+[ext_resource type="Script" uid="uid://ds7bow143uddm" path="res://difficulty_selection.gd" id="1_l05gu"]
+[ext_resource type="Texture2D" uid="uid://da2bnoy4elgfl" path="res://UI Art/menu_art.png" id="2_3ne84"]
+[ext_resource type="Texture2D" uid="uid://bpgqhewy1sk6s" path="res://UI Art/dif_arrow_right.png" id="4_3ne84"]
+[ext_resource type="Script" uid="uid://cl386c3f4v68m" path="res://back_button.gd" id="4_7yjbh"]
+[ext_resource type="Texture2D" uid="uid://hsvh25f57f2j" path="res://UI Art/dif_arrow_left.png" id="4_dx02o"]
+[ext_resource type="FontFile" uid="uid://dow138wpjmw0p" path="res://pixelatedczs.ttf" id="4_m3jel"]
+[ext_resource type="Script" uid="uid://dkj4m53v5s0xm" path="res://controller_start.gd" id="4_ovc01"]
+[ext_resource type="Texture2D" uid="uid://dl3p45mollttk" path="res://UI Art/R1_button.png" id="6_m3jel"]
+[ext_resource type="Texture2D" uid="uid://jt0qdcsvx3u" path="res://UI Art/L1_button.png" id="7_7yjbh"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_glbon"]
+texture = ExtResource("2_3ne84")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l3jdu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l05gu"]
+bg_color = Color(5.43877e-06, 0.537353, 0.390749, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dx02o"]
+bg_color = Color(0, 0.365664, 0.262604, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ne84"]
+bg_color = Color(0, 0.736309, 0.539641, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ovc01"]
+size = Vector2(240, 88)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_53qos"]
+texture = ExtResource("4_3ne84")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3ne84"]
+texture = ExtResource("4_dx02o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m3jel"]
+texture = ExtResource("4_dx02o")
+
+[node name="difficulty_selection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l05gu")
+metadata/_edit_horizontal_guides_ = [327.0]
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_glbon")
+
+[node name="dif_label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 112.0
+offset_right = 716.0
+offset_bottom = 168.0
+theme_override_constants/outline_size = 17
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 42
+text = "DIFFICULTY"
+
+[node name="shopper_label" type="Label" parent="."]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = 449.0
+offset_top = 198.0
+offset_right = 705.0
+offset_bottom = 262.0
+theme_override_colors/font_color = Color(3.17663e-06, 0.906017, 0.448581, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 48
+text = "SHOPPER"
+horizontal_alignment = 1
+
+[node name="knight_label" type="Label" parent="."]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = 452.0
+offset_top = 194.0
+offset_right = 708.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(1, 0.816849, 0.262472, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 54
+text = "KNIGHT"
+horizontal_alignment = 1
+
+[node name="dragon_label" type="Label" parent="."]
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = 453.0
+offset_top = 192.0
+offset_right = 709.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.917199, 0, 0.241325, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 54
+text = "DRAGON"
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 192.0
+offset_right = 704.0
+offset_bottom = 272.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 200.0
+offset_right = 696.0
+offset_bottom = 264.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -119.0
+offset_top = -3.0
+offset_right = 119.0
+offset_bottom = 193.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="start_button" type="Button" parent="VBoxContainer"]
+z_index = 20
+layout_mode = 2
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 54
+theme_override_styles/focus = SubResource("StyleBoxEmpty_l3jdu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l05gu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dx02o")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ne84")
+text = " START"
+
+[node name="controller_start" type="Area2D" parent="VBoxContainer/start_button"]
+collision_layer = 2147483648
+collision_mask = 2147483648
+script = ExtResource("4_ovc01")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VBoxContainer/start_button/controller_start"]
+position = Vector2(119, 43)
+shape = SubResource("RectangleShape2D_ovc01")
+
+[node name="back_button" type="Button" parent="VBoxContainer"]
+z_index = 20
+layout_mode = 2
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("4_m3jel")
+theme_override_font_sizes/font_size = 54
+theme_override_styles/focus = SubResource("StyleBoxEmpty_l3jdu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l05gu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dx02o")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ne84")
+text = "BACK"
+
+[node name="controller_back" type="Area2D" parent="VBoxContainer/back_button"]
+collision_layer = 2147483648
+collision_mask = 2147483648
+script = ExtResource("4_7yjbh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VBoxContainer/back_button/controller_back"]
+position = Vector2(119, 43)
+shape = SubResource("RectangleShape2D_ovc01")
+
+[node name="next_button" type="Button" parent="."]
+z_index = 20
+layout_mode = 0
+offset_left = 696.0
+offset_top = 192.0
+offset_right = 777.0
+offset_bottom = 268.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/hover = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_53qos")
+theme_override_styles/normal = SubResource("StyleBoxTexture_53qos")
+
+[node name="prev_button" type="Button" parent="."]
+z_index = 100
+layout_mode = 0
+offset_left = 376.0
+offset_top = 192.0
+offset_right = 456.0
+offset_bottom = 264.0
+theme_override_styles/focus = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/hover = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_3ne84")
+theme_override_styles/normal = SubResource("StyleBoxTexture_m3jel")
+
+[node name="R1" type="Sprite2D" parent="."]
+position = Vector2(736, 279)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("6_m3jel")
+
+[node name="L1" type="Sprite2D" parent="."]
+position = Vector2(416, 280)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("7_7yjbh")
+
+[connection signal="pressed" from="VBoxContainer/start_button" to="." method="_on_start_button_pressed"]
+[connection signal="area_entered" from="VBoxContainer/start_button/controller_start" to="VBoxContainer/start_button/controller_start" method="_on_area_entered"]
+[connection signal="area_exited" from="VBoxContainer/start_button/controller_start" to="VBoxContainer/start_button/controller_start" method="_on_area_exited"]
+[connection signal="pressed" from="VBoxContainer/back_button" to="." method="_on_back_button_pressed"]
+[connection signal="area_entered" from="VBoxContainer/back_button/controller_back" to="VBoxContainer/back_button/controller_back" method="_on_area_entered"]
+[connection signal="area_exited" from="VBoxContainer/back_button/controller_back" to="VBoxContainer/back_button/controller_back" method="_on_area_exited"]
+[connection signal="pressed" from="next_button" to="." method="_on_next_button_pressed"]
+[connection signal="pressed" from="prev_button" to="." method="_on_prev_button_pressed"]

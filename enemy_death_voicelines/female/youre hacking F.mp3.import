@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ttfclrps5a35"
+path="res://.godot/imported/youre hacking F.mp3-8ae9c885bdac06a524a5512622c63675.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/female/youre hacking F.mp3"
+dest_files=["res://.godot/imported/youre hacking F.mp3-8ae9c885bdac06a524a5512622c63675.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

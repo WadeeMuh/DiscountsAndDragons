@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bm2b1830x3d6t"
+path="res://.godot/imported/really a girl F.mp3-f155b4282a327d74776cb852c365bbf2.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/female/really a girl F.mp3"
+dest_files=["res://.godot/imported/really a girl F.mp3-f155b4282a327d74776cb852c365bbf2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

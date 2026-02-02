@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dn4mytmlyued"
+path="res://.godot/imported/silly ow M.mp3-c57248e7d5f3efc6c956dcbd755575ff.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/silly ow M.mp3"
+dest_files=["res://.godot/imported/silly ow M.mp3-c57248e7d5f3efc6c956dcbd755575ff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

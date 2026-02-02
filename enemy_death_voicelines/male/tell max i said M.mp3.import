@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c8savjlusv0yp"
+path="res://.godot/imported/tell max i said M.mp3-017b6ad3c57267e13efda3ba6af49561.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/tell max i said M.mp3"
+dest_files=["res://.godot/imported/tell max i said M.mp3-017b6ad3c57267e13efda3ba6af49561.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,138 @@
+[gd_scene load_steps=10 format=3 uid="uid://dcwlpjw0lcthn"]
+
+[ext_resource type="FontFile" uid="uid://dow138wpjmw0p" path="res://pixelatedczs.ttf" id="1_hdmo1"]
+[ext_resource type="Script" uid="uid://dg7jsdtoqt3dp" path="res://pause_menu.gd" id="1_nwcfo"]
+[ext_resource type="Script" uid="uid://cltls3kdv18vg" path="res://controller_restart.gd" id="3_05uyy"]
+[ext_resource type="Script" uid="uid://ch31akmxtq6m7" path="res://controller_quit_run.gd" id="4_p81d2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d3xb4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_05uyy"]
+bg_color = Color(5.43877e-06, 0.537353, 0.390749, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p81d2"]
+bg_color = Color(0, 0.365664, 0.262604, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2nc7s"]
+bg_color = Color(0, 0.736309, 0.539641, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 27
+corner_radius_top_right = 27
+corner_radius_bottom_right = 27
+corner_radius_bottom_left = 27
+shadow_color = Color(0, 0, 0, 0.635294)
+shadow_size = 13
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nwcfo"]
+size = Vector2(197, 62)
+
+[node name="pause_menu" type="Control"]
+z_index = 19
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nwcfo")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 2
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.392157, 1, 0.717647, 0.333333)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -98.0
+offset_top = -69.5
+offset_right = 183.0
+offset_bottom = 117.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+theme_override_constants/separation = 11
+
+[node name="restart_button" type="Button" parent="ColorRect/VBoxContainer"]
+z_index = 20
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("1_hdmo1")
+theme_override_font_sizes/font_size = 54
+theme_override_styles/focus = SubResource("StyleBoxEmpty_d3xb4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_05uyy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_p81d2")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2nc7s")
+text = " RESTART"
+
+[node name="quit_button" type="Button" parent="ColorRect/VBoxContainer"]
+z_index = 20
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("1_hdmo1")
+theme_override_font_sizes/font_size = 54
+theme_override_styles/focus = SubResource("StyleBoxEmpty_d3xb4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_05uyy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_p81d2")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2nc7s")
+text = "QUIT"
+
+[node name="controller_restart" type="Area2D" parent="."]
+position = Vector2(0, 33)
+collision_layer = 2147483648
+collision_mask = 2147483648
+script = ExtResource("3_05uyy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller_restart"]
+position = Vector2(576, 253)
+shape = SubResource("RectangleShape2D_nwcfo")
+
+[node name="controller_quit" type="Area2D" parent="."]
+position = Vector2(0, 33)
+collision_layer = 2147483648
+collision_mask = 2147483648
+script = ExtResource("4_p81d2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="controller_quit"]
+position = Vector2(576.5, 322)
+shape = SubResource("RectangleShape2D_nwcfo")
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/restart_button" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/quit_button" to="." method="_on_quit_button_pressed"]
+[connection signal="area_entered" from="controller_restart" to="controller_restart" method="_on_area_entered"]
+[connection signal="area_exited" from="controller_restart" to="controller_restart" method="_on_area_exited"]
+[connection signal="area_entered" from="controller_quit" to="controller_quit" method="_on_area_entered"]
+[connection signal="area_exited" from="controller_quit" to="controller_quit" method="_on_area_exited"]

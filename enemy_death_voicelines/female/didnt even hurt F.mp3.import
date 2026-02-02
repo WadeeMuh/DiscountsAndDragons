@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dd7inwhijbbne"
+path="res://.godot/imported/didnt even hurt F.mp3-5373caa2be9180e555a56cd852de0b0e.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/female/didnt even hurt F.mp3"
+dest_files=["res://.godot/imported/didnt even hurt F.mp3-5373caa2be9180e555a56cd852de0b0e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

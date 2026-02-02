@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://cseup15rl7m0j"]
+
+[ext_resource type="Texture2D" uid="uid://cbxplkaekyxeo" path="res://characters/arrow_projectile.png" id="1_aha1o"]
+[ext_resource type="Script" uid="uid://b3510jgt6obun" path="res://arrow.gd" id="1_uj8l3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y4hrx"]
+size = Vector2(14, 5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ndhl"]
+size = Vector2(14, 5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_acd0x"]
+size = Vector2(14, 5)
+
+[node name="arrow" type="Area2D"]
+z_index = 10
+collision_layer = 1044
+collision_mask = 1044
+monitoring = false
+script = ExtResource("1_uj8l3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(5, 0)
+texture = ExtResource("1_aha1o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(5, 0.5)
+shape = SubResource("RectangleShape2D_y4hrx")
+
+[node name="wall_hitbox" type="Area2D" parent="."]
+collision_layer = 128
+collision_mask = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="wall_hitbox"]
+position = Vector2(5, 0.5)
+shape = SubResource("RectangleShape2D_2ndhl")
+
+[node name="shop_hitbox" type="Area2D" parent="."]
+collision_layer = 1073741824
+collision_mask = 1073741824
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="shop_hitbox"]
+position = Vector2(5, 0.5)
+shape = SubResource("RectangleShape2D_acd0x")
+
+[connection signal="area_entered" from="wall_hitbox" to="." method="_on_wall_hitbox_area_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ranhlalahuab"
+path="res://.godot/imported/wasnt even trying F.mp3-96c0baf2255a85a0ce54250ea18d9528.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/female/wasnt even trying F.mp3"
+dest_files=["res://.godot/imported/wasnt even trying F.mp3-96c0baf2255a85a0ce54250ea18d9528.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3 uid="uid://cuyqjq31vyppi"]
+
+[ext_resource type="Script" uid="uid://cd7pyhuj40ws6" path="res://dragon_fireball.gd" id="1_cl2hb"]
+[ext_resource type="Texture2D" uid="uid://065pvrsqem2f" path="res://characters/dragon_fireball.png" id="1_eco3o"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cl2hb"]
+atlas = ExtResource("1_eco3o")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7j1af"]
+atlas = ExtResource("1_eco3o")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o2rbk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cl2hb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7j1af")
+}],
+"loop": true,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_eco3o"]
+radius = 8.0
+height = 26.0
+
+[node name="dragon_fireball" type="Area2D"]
+collision_layer = 12288
+collision_mask = 12288
+script = ExtResource("1_cl2hb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+rotation = 3.14159
+sprite_frames = SubResource("SpriteFrames_o2rbk")
+frame_progress = 0.312218
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_eco3o")

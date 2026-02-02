@@ -1,0 +1,136 @@
+[gd_scene load_steps=9 format=3 uid="uid://bg72gvdq5fy78"]
+
+[ext_resource type="Script" uid="uid://bl1u5ox6eaaxl" path="res://Room Scenes/shop_menu.gd" id="1_47ent"]
+[ext_resource type="Texture2D" uid="uid://c2g4u547qa5jd" path="res://UI Art/shop_icons.png" id="1_c4ob1"]
+[ext_resource type="Texture2D" uid="uid://irgx5mny7bmt" path="res://UI Art/money.png" id="2_47ent"]
+[ext_resource type="FontFile" uid="uid://dow138wpjmw0p" path="res://pixelatedczs.ttf" id="3_yg5d0"]
+[ext_resource type="Texture2D" uid="uid://g85chha0ofi7" path="res://UI Art/health_shop_icon.png" id="5_yg5d0"]
+[ext_resource type="Texture2D" uid="uid://dqb0ma62c3cyk" path="res://UI Art/controller_store_x.png" id="6_h23qx"]
+[ext_resource type="Texture2D" uid="uid://eufu21cw4sad" path="res://UI Art/controller_store_o.png" id="7_sqgxx"]
+[ext_resource type="AudioStream" uid="uid://c6tjcedsgv65o" path="res://SFX/shop_buy.mp3" id="8_sqgxx"]
+
+[node name="shop_menu" type="StaticBody2D"]
+position = Vector2(3, 0)
+script = ExtResource("1_47ent")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -3.0
+offset_top = -66.0
+offset_right = 130.0
+offset_bottom = 42.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+offset_top = -63.0
+offset_right = 127.0
+offset_bottom = 39.0
+color = Color(0.282353, 0.690196, 0.556863, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect3" type="ColorRect" parent="."]
+offset_top = -3.0
+offset_right = 127.0
+color = Color(0, 0, 0, 1)
+
+[node name="dmg_upgrade_symbol" type="Sprite2D" parent="."]
+position = Vector2(65, -33)
+scale = Vector2(3.29688, 3.54688)
+texture = ExtResource("1_c4ob1")
+
+[node name="attack_buy_button" type="Button" parent="."]
+z_index = -1
+offset_top = -63.0
+offset_right = 127.0
+offset_bottom = 39.0
+
+[node name="money__symbol" type="Sprite2D" parent="."]
+position = Vector2(77, 19)
+scale = Vector2(2.15625, 2.28125)
+texture = ExtResource("2_47ent")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 38.0
+offset_top = -8.0
+offset_right = 62.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_yg5d0")
+theme_override_font_sizes/font_size = 36
+text = "5"
+
+[node name="ColorRect4" type="ColorRect" parent="."]
+z_index = 1
+offset_left = 133.0
+offset_top = -63.0
+offset_right = 260.0
+offset_bottom = 39.0
+color = Color(0.351568, 0.621634, 0.904772, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="."]
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.611111
+anchor_right = 1.0
+anchor_bottom = 0.611111
+offset_left = 130.0
+offset_top = -66.0
+offset_right = 263.0
+offset_bottom = 42.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect6" type="ColorRect" parent="."]
+z_index = 1
+offset_left = 133.0
+offset_top = -3.0
+offset_right = 260.0
+color = Color(0, 0, 0, 1)
+
+[node name="health_upgrade_symbol" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(196, -33)
+scale = Vector2(3.4, 3.4)
+texture = ExtResource("5_yg5d0")
+
+[node name="health_buy_button" type="Button" parent="."]
+z_index = -1
+offset_left = 133.0
+offset_top = -63.0
+offset_right = 260.0
+offset_bottom = 39.0
+
+[node name="Label2" type="Label" parent="."]
+z_index = 1
+offset_left = 171.0
+offset_top = -8.0
+offset_right = 195.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_yg5d0")
+theme_override_font_sizes/font_size = 36
+text = "5"
+
+[node name="money__symbol2" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(210, 19)
+scale = Vector2(2.156, 2.413)
+texture = ExtResource("2_47ent")
+
+[node name="controller_shop_X_input" type="Sprite2D" parent="."]
+position = Vector2(62, 64)
+scale = Vector2(2.5625, 2.5)
+texture = ExtResource("6_h23qx")
+
+[node name="controller_shop_O_input" type="Sprite2D" parent="."]
+position = Vector2(196, 64)
+scale = Vector2(2.5625, 2.5)
+texture = ExtResource("7_sqgxx")
+
+[node name="SFX" type="Node2D" parent="."]
+
+[node name="buy_sfx" type="AudioStreamPlayer2D" parent="SFX"]
+stream = ExtResource("8_sqgxx")
+
+[connection signal="pressed" from="attack_buy_button" to="." method="_on_attack_buy_button_pressed"]
+[connection signal="pressed" from="health_buy_button" to="." method="_on_health_buy_button_pressed"]

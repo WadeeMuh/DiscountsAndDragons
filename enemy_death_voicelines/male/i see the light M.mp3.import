@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://rmmphf1s27e6"
+path="res://.godot/imported/i see the light M.mp3-83148c73951e73485001c686024dfe8b.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/i see the light M.mp3"
+dest_files=["res://.godot/imported/i see the light M.mp3-83148c73951e73485001c686024dfe8b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

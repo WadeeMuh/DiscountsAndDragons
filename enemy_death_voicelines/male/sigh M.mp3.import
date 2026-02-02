@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://gxuw3hio7rwe"
+path="res://.godot/imported/sigh M.mp3-701e7fdabf7c31022e5ddef5390f7fe2.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/male/sigh M.mp3"
+dest_files=["res://.godot/imported/sigh M.mp3-701e7fdabf7c31022e5ddef5390f7fe2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

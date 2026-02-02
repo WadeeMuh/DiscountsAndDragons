@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b27nu738qbb5s"
+path="res://.godot/imported/ow F.mp3-5fead43a9974f275db3d36cc7cb483eb.mp3str"
+
+[deps]
+
+source_file="res://enemy_death_voicelines/female/ow F.mp3"
+dest_files=["res://.godot/imported/ow F.mp3-5fead43a9974f275db3d36cc7cb483eb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
